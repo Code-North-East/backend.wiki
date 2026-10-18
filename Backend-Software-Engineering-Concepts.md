@@ -29,6 +29,10 @@ This wiki page will contain all the technical documentation along with designs r
     - Cidaas Sherpa
 
 ## Content Delivery Network
-CDN is a network of edge servers that serve content from a location near to the user. 
+CDN is a network of edge servers that serve content from a location near to the user. The architecture has four components:
+- Point of presence: These are data centers which have cluster of edge servers which delivers the content to the nearby users.
+- Edge servers:Edge servers stays inside Point of Presence stores the content, so that it does not have to pull from the main source.
+- Routing layer: Which is responsible for sending each request to the edge server.
+- Caching layer: Which will decide what should be cached and for how long it should be cached. 
 
 ## Blob Storage (S3)
