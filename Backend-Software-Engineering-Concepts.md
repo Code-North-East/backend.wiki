@@ -10,14 +10,25 @@ This wiki page will contain all the technical documentation along with designs r
     - Caching
     - Logging and Monitoring
     - CI/CD pipelines
+    - Relational Databases
+    - Mongo
+    - Vector Databses
+    - Redis
+    - Other databases
+
 - Low Level Design
     - Creational Design Patterns
     - Concurrency
-    - Multi threading 
+    - Multi-threading and asynchronous programming
 
+- Language Fundamentals
+    - Golang
+    - Python
+
+- Project architecture
+    - Cidaas Sherpa
 
 ## Content Delivery Network
 CDN is a network of edge servers that serve content from a location near to the user. 
-
 
 ## Blob Storage (S3)
