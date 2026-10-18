@@ -1,4 +1,20 @@
 # Tech Design Documentation for Backend
+(Draft Mode)
+
+This wiki page will contain all the technical documentation along with designs related to the backend engineering concepts. No more documentation will be kept in the [backend](https://github.com/Code-North-East/backend) repository.
+
+- High Level Design
+    - Content Delivery Network
+    - Blob Storage
+    - Load Balancers
+    - Caching
+    - Logging and Monitoring
+    - CI/CD pipelines
+- Low Level Design
+    - Creational Design Patterns
+    - Concurrency
+    - Multi threading 
+
 
 ## Content Delivery Network
 CDN is a network of edge servers that serve content from a location near to the user. 
