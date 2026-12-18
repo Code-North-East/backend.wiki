@@ -36,3 +36,14 @@ CDN is a network of edge servers that serve content from a location near to the 
 - Caching layer: Which will decide what should be cached and for how long it should be cached. 
 
 ## Blob Storage (S3)
+
+## Low level design concepts:
+
+### Creational Design Patterns
+
+#### Singleton pattern
+
+Go example:
+
+```go
+```
